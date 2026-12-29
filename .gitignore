@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+node_modules/
+runtime/
+installer/stage/
+installer/payload.nsh
+installer/delete.nsh
+installer/payload.sha256
+settings.json
+history.sqlite3*
+credentials.dpapi
+port.json
+service.lock
+*.log
+.env

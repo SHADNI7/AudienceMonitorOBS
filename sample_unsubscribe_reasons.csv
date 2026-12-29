@@ -1,0 +1,4 @@
+index,name,email,price,total,start_date,end_date,reason,level_name
+1,FictionalFox,fixture-one@example.invalid,0,0,2026-01-02,2026-03-04,synthetic reason A,Synthetic tier A
+2,FictionalFox,fixture-two@example.invalid,0,0,2026-01-05,2026-03-05T12:30:00+05:00,synthetic reason B,Synthetic tier B
+3,PublicAlias,,0,0,01.02.2026,04.03.2026,synthetic unknown reason,Synthetic tier A
